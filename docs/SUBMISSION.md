@@ -1,6 +1,6 @@
 # DoraHacks submission
 
-Copy each block into the matching field of the BUIDL form. Fill in the `TODO`s when they're ready.
+Copy each block into the matching field of the BUIDL form.
 
 ## Name
 
@@ -89,7 +89,7 @@ Every run since Phase 1 is in `docs/TX_HASHES.md`. The mainnet log is in `docs/M
 
 ## Team
 
-One builder: TODO (your name or handle as it should appear). All work was built during the event; the first commit is from 12 November 2026.
+**Team LORDS**, a team of one: Daniel Adedokun, who designed, built and tested everything, and is Steward's first user. All work was built during the event; the first commit is from 12 November 2026.
 
 ## Final checklist (Phase 7)
 
