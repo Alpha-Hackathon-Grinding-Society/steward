@@ -10,7 +10,9 @@ Set your money rules once: a share of every paycheck goes into savings, vested t
 
 ## Demo video
 
-Coming with the submission (under 3 minutes; script in [docs/DEMO.md](docs/DEMO.md)).
+[![Watch the Steward demo on YouTube](docs/video/thumbnail.png)](https://youtu.be/OGyvLSo6Onw)
+
+**[Watch the 2:48 demo on YouTube](https://youtu.be/OGyvLSo6Onw).** The problem, the research behind it, then all three rules running on mainnet, ending with a full Guardian cycle. How it was made: [docs/DEMO.md](docs/DEMO.md).
 
 ## On-chain evidence
 

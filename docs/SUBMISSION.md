@@ -1,6 +1,6 @@
 # DoraHacks submission
 
-Copy each block into the matching field of the BUIDL form. Fill in the `TODO`s when they're ready.
+Copy each block into the matching field of the BUIDL form.
 
 ## Name
 
@@ -20,7 +20,7 @@ Set It and Forget It
 - The builder's real mainnet vault, read-only in the app: https://steward-reactive.vercel.app/?watch=0x810fCBF8A695Ffa0e4480207c667995139F33276&net=mainnet
 - Sample dashboard with no wallet: https://steward-reactive.vercel.app/?preview=active
 - Repository: https://github.com/Alpha-Hackathon-Grinding-Society/steward
-- Demo video: TODO (under 3 minutes)
+- Demo video (2:48): https://youtu.be/OGyvLSo6Onw
 - Judges' guide: https://github.com/Alpha-Hackathon-Grinding-Society/steward/blob/main/JUDGES.md
 
 ## Description
@@ -89,7 +89,7 @@ Every run since Phase 1 is in `docs/TX_HASHES.md`. The mainnet log is in `docs/M
 
 ## Team
 
-One builder: TODO (your name or handle as it should appear). All work was built during the event; the first commit is from 12 November 2026.
+**Team LORDS**, a team of one: Daniel Adedokun, who designed, built and tested everything, and is Steward's first user. All work was built during the event; the first commit is from 12 November 2026.
 
 ## Final checklist (Phase 7)
 
@@ -97,7 +97,7 @@ One builder: TODO (your name or handle as it should appear). All work was built 
 - [x] Public repository link (MIT): https://github.com/Alpha-Hackathon-Grinding-Society/steward
 - [x] Deployed addresses, testnet and mainnet (above)
 - [x] Transaction hashes for every rule (above; re-checked by `make check-live`)
-- [ ] Demo video under 3 minutes (script: `docs/DEMO.md`)
+- [x] Demo video under 3 minutes: https://youtu.be/OGyvLSo6Onw (2:48)
 - [x] All work built during the event (first commit 2026-11-12)
 - [ ] Someone who did not build it has set up a vault from the page (steps: `JUDGES.md` §6)
 - [ ] Mainnet vault has run 7+ days (from 2026-11-26 to 2026-12-03); usage table updated
