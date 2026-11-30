@@ -5,6 +5,7 @@ Steward gives each user one savings vault on Base and three money rules that run
 - **The builder's real mainnet vault, live in the app:** [steward-reactive.vercel.app/?watch=0x810fCBF8A695Ffa0e4480207c667995139F33276&net=mainnet](https://steward-reactive.vercel.app/?watch=0x810fCBF8A695Ffa0e4480207c667995139F33276&net=mainnet) (read-only, no wallet needed)
 - **App:** https://steward-reactive.vercel.app/ (add [`?preview=active`](https://steward-reactive.vercel.app/?preview=active) for a full dashboard with sample data)
 - **Repo:** https://github.com/Alpha-Hackathon-Grinding-Society/steward (MIT)
+- **Demo video (2:48):** https://youtu.be/OGyvLSo6Onw
 - **Track:** Set It and Forget It
 
 ## 1. Check every claim yourself (one command, no keys)
@@ -14,14 +15,14 @@ git clone https://github.com/Alpha-Hackathon-Grinding-Society/steward.git && cd 
 node scripts/check-live.mjs        # or: make check-live   (Node 18+, nothing to install)
 ```
 
-For each reactive loop listed in [`scripts/evidence.json`](scripts/evidence.json) (5 on mainnet and 7 on testnet), the script reads the receipts from public RPCs. It checks that:
+For each reactive loop listed in [`scripts/evidence.json`](scripts/evidence.json) (8 on mainnet and 7 on testnet), the script reads the receipts from public RPCs. It checks that:
 
 1. every transaction succeeded;
 2. the Reactive transaction carries the Rulebook's own event, and **that event names the origin transaction it reacted to** (`originTxHash` is an indexed topic);
 3. the Reactive transaction queues a callback to the executor on the destination chain;
 4. the callback was **delivered by Reactive's callback proxy** and emits the executor's event **with the same nonce the Rulebook requested**.
 
-It then reads the mainnet vault and Rulebook as they are now: balance, Guardian state, REACT left, debt. It exits non-zero if any check fails. The last run (2026-11-26) ended with `All checks passed.` after 68 checks.
+It then reads the mainnet vault and Rulebook as they are now: balance, Guardian state, REACT left, debt. It exits non-zero if any check fails. The last run (2026-11-30) ended with `All checks passed.` after 88 checks.
 
 ## 2. Mainnet: the builder's own vault, on real income
 
