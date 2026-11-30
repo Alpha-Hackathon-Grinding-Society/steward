@@ -13,19 +13,19 @@ Every scene has a **fallback** of real on-chain hashes, so a failed live take ne
 
 ## The finished video: the story cut (made automatically, 2026-11-30)
 
-The submission video, `steward-demo-story.mp4`, runs **2:54** at 1080p. It tells the story in eight parts, and a tracker at the top of the screen (`HOOK · INTRO · PROBLEM · RESEARCH · SOLUTION · DEMO · TAKEAWAY · NEXT`) lights the current one. The voice is Microsoft's conversational "Andrew Multilingual" at normal speed, reading a first-person script. The whole video uses only the design system's two fonts: Inter, and Roboto Mono for labels, captions included.
+The submission video, `steward-demo-story.mp4`, runs **2:48** at 1080p. It tells the story in eight parts, and a tracker at the top of the screen (`HOOK · INTRO · PROBLEM · RESEARCH · SOLUTION · DEMO · TAKEAWAY · NEXT`) lights the current one. The voice is "Chris" from ElevenLabs (free plan, credited on the last slide and in the description), reading a first-person script. The whole video uses only the design system's two fonts: Inter, and Roboto Mono for labels, captions included.
 
 | Time | Part | What is on screen |
 | --- | --- | --- |
 | 0:00 | Hook | A question ("What if your money followed your rules, even when you forget it exists?"), then the real vault: this morning's 0.10 USDC payment on the money map, +0.02 saved one second later. |
-| 0:12 | Intro | The logo and "Hi, I'm Daniel": builder and first user, Set It and Forget It track. |
-| 0:18 | Problem | Your bank runs money rules for you; your wallet runs nothing unless you sign each time, or a bot holds your key. Savings skipped, vesting unclaimed, family locked out. |
-| 0:36 | Research | A bar chart: automatic savers went from 3.5% of pay to 13.6% (Thaler & Benartzi, *Journal of Political Economy*, 2004). Then 3.7 M BTC estimated lost for good (Chainalysis, 2020): "Crypto has no beneficiary form." Sources are on screen. |
-| 0:53 | Solution | The three rules, then the architecture with a spotlight that follows the voice. |
+| 0:11 | Intro | The logo and "Hi, I'm Daniel": builder and first user, Set It and Forget It track. |
+| 0:15 | Problem | Your bank runs money rules for you; your wallet runs nothing unless you sign each time, or a bot holds your key. Savings skipped, vesting unclaimed, family locked out. |
+| 0:35 | Research | A bar chart: automatic savers went from 3.5% of pay to 13.6% (Thaler & Benartzi, *Journal of Political Economy*, 2004). Then 3.7 M BTC estimated lost for good (Chainalysis, 2020): "Crypto has no beneficiary form." Sources are on screen. |
+| 0:51 | Solution | The three rules, then the architecture with a spotlight that follows the voice. |
 | 1:18 | Demo | Setup in `?preview` mode; Rule 1's three mainnet transactions; Rule 2's claims (time-lapse, then all three); the Guardian's Arbitrum activity, the silence time-lapse to `(v) RELEASED`, and the full cycle's three transactions. |
-| 2:14 | Demo: evidence | The scoreboard (≈ 1.5 s, 3/3 rules on mainnet, $0.003 a day, 7 limits through 50,000 random calls), the live vault through its `?watch` link, and real `check-live` output from 2026-11-30 (3 splits, all checks passed). |
-| 2:38 | Takeaway | "Set your rules once. Your money goes only where you said." You can always withdraw. |
-| 2:45 | Next | Try it on testnet, watch the vault live, read the code; "Set your money rules once, and forget them." |
+| 2:10 | Demo: evidence | The scoreboard (≈ 1.5 s, 3/3 rules on mainnet, $0.003 a day, 7 limits through 50,000 random calls), the live vault through its `?watch` link, and real `check-live` output from 2026-11-30 (3 splits, all checks passed). |
+| 2:32 | Takeaway | "Set your rules once. Your money goes only where you said." You can always withdraw. |
+| 2:38 | Next | Try it on testnet, watch the vault live, read the code; "Set your money rules once, and forget them." |
 
 The earlier **STAR cut** (`steward-demo-star.mp4`, 2:40, Situation › Task › Action › Result) is kept as an alternative.
 
@@ -43,11 +43,11 @@ The earlier **STAR cut** (`steward-demo-star.mp4`, 2:40, Situation › Task › 
 
 How both cuts were made:
 
-- **Voice:** Microsoft's neural voices through edge-tts: "Andrew Multilingual" for the story cut, "Andrew" for the STAR cut. Their word timings cut each scene and time the captions and on-screen animations.
+- **Voice:** ElevenLabs' "Chris" for the story cut (word timings from its character alignment); Microsoft's "Andrew" through edge-tts for the STAR cut. The word timings cut each scene and time the captions and on-screen animations.
 - **App footage:** recorded by Playwright from the production build, at 140% zoom. The real mainnet vault is shown through its read-only `?watch` link; the setup form in `?preview` mode, where nothing is signed.
-- **Cards:** in Steward's style. Every number and hash on them is real, taken from `scripts/check-live.mjs`, the claim scan and this repo's docs.
+- **Cards:** in Steward's style, rendered frame by frame for the story cut (a paused clock stepped 1/30 s at a time), so a busy machine cannot put them out of sync with the voice. Every number and hash on them is real, taken from `scripts/check-live.mjs`, the claim scan and this repo's docs.
 - **Time-lapses:** frames of the showcase vault's watch page, one every 3 minutes from 20:56 to 00:04 UTC on 2026-11-27/28. They cover the last hourly claim (21:12), `[!] WARNING` (22:17) and `(v) RELEASED` (23:35).
-- **Files:** local, not in the repo. `steward-demo-story.mp4` is the submission cut (2:54); `steward-demo-star.mp4` is the STAR cut (2:40); `steward-demo.mp4` is the first, 2:18 cut; `steward-showcase/timelapse.mp4` is the time-lapse alone.
+- **Files:** local, not in the repo. `steward-demo-story.mp4` is the submission cut (2:48); `steward-demo-star.mp4` is the STAR cut (2:40); `steward-demo.mp4` is the first, 2:18 cut; `steward-showcase/timelapse.mp4` is the time-lapse alone.
 
 The script below is the longer manual version. Use it to re-shoot any scene live.
 
@@ -216,13 +216,13 @@ Every user gets a savings vault on Base and their own Rulebook, a reactive contr
 
 Chapters:
 00:00 What if your money followed your rules?
-00:18 The problem: your bank runs money rules, your wallet doesn't
-00:36 The research: automatic saving works, and crypto has no beneficiary form
-00:53 The solution: three rules, and how they run on Reactive Network
+00:15 The problem: your bank runs money rules, your wallet doesn't
+00:35 The research: automatic saving works, and crypto has no beneficiary form
+00:51 The solution: three rules, and how they run on Reactive Network
 01:18 Demo: setup, pay yourself first, claim and secure
-01:48 Demo: the Guardian's full cycle on mainnet
-02:14 The numbers, and a live vault anyone can check
-02:38 The takeaway, and how to try it
+01:45 Demo: the Guardian's full cycle on mainnet
+02:10 The numbers, and a live vault anyone can check
+02:32 The takeaway, and how to try it
 
 Try it: https://steward-reactive.vercel.app/
 See the builder's real mainnet vault, read-only: https://steward-reactive.vercel.app/?watch=0x810fCBF8A695Ffa0e4480207c667995139F33276&net=mainnet
@@ -230,6 +230,8 @@ Code, tests and every transaction hash: https://github.com/Alpha-Hackathon-Grind
 Check every claim yourself, no keys: node scripts/check-live.mjs
 
 Built for the Reactive Omni Buildathon, Set It and Forget It track.
+
+Voice: Chris, by ElevenLabs.
 
 Research cited: Thaler & Benartzi, "Save More Tomorrow", Journal of Political Economy, 2004 (savings rates 3.5% → 13.6%). Chainalysis, 2020 (about 3.7 million BTC untouched for 5+ years, estimated lost).
 
