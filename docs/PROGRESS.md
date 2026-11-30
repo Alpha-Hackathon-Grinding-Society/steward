@@ -4,7 +4,7 @@ One report per phase, newest last, each in the same template.
 
 ## Phase 0 report: Setup
 
-Gate: PASSED. CI green on `devops` (run 43456412724) and on `main` after PR #1 merged (commit `7de1f7e`).
+Gate: PASSED. CI green on `devops` (run 43456412724) and on `main` after PR #1 merged (commit `4550fd1`).
 
 Built
 - Foundry project in `contracts/` (`foundry.toml`, `remappings.txt`, layout from the project plan with `src/`, `script/e2e`, `script/ops`, `test/{unit,fuzz,invariant,fork}`, `deployments/`)
