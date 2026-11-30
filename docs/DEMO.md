@@ -11,15 +11,25 @@
 
 Every scene has a **fallback** of real on-chain hashes, so a failed live take never blocks the video.
 
-## The finished video (made automatically, 2026-11-28)
+## The finished video: the STAR cut (made automatically, 2026-11-30)
 
-The cut below was produced without filming: **2:18**, 1080p, with an AI voice and burned-in captions.
+The submission video, `steward-demo-star.mp4`, runs **2:40** at 1080p, with an AI voice and burned-in captions. It was produced without filming. It follows **STAR** (Situation, Task, Action, Result) after a short cold open. A tracker at the top of the screen (`SITUATION › TASK › ACTION › RESULT`) lights the current step, so a judge always knows where the story is.
 
-- **Voice:** Microsoft's neural voice "Andrew" (edge-tts), reading the scene lines, with word timings used to cut each scene and time its captions.
+| Time | Step | What is on screen |
+| --- | --- | --- |
+| 0:00 | Cold open | The real mainnet vault: 1.00 USDC paid, +0.20 saved about 1.5 s later. Then the showcase vault turning `(v) RELEASED`. "No bot. No server. Nobody pressed a button." |
+| 0:14 | **S**ituation | Your bank runs money rules for you (standing orders, automatic savings, a beneficiary). Your wallet runs nothing unless you sign each time, or a bot holds your key. Result: savings skipped, vesting unclaimed, family locked out. |
+| 0:35 | **T**ask | Three money rules that run themselves. No bot, no server, no hot key. Funds go only to your vault, your cold wallet or your beneficiary. |
+| 0:50 | **A**ction | The architecture, with a spotlight that follows the voice: Rulebook, your activity, cron, executor. Then setup in `?preview` mode; Rule 1's three mainnet transactions; Rule 2's last hourly claim as a time-lapse, then all three claims; the Guardian's Arbitrum activity, then silence as a time-lapse to `(v) RELEASED`. |
+| 1:54 | **R**esult | The Guardian's full cycle on mainnet (Warning → Released → `VaultReleased`, +0.50 USDC to the beneficiary). Then a scoreboard: ≈ 1.5 s, 3/3 rules on mainnet, $0.003 a day, 7 limits held through 50,000 random test calls. Then the live vault through its `?watch` link, real `check-live` output, and the safety limits. |
+
+How it was made:
+
+- **Voice:** Microsoft's neural voice "Andrew" (edge-tts). Its word timings cut each scene and time the captions and on-screen animations.
 - **App footage:** recorded by Playwright from the production build, at 140% zoom. The real mainnet vault is shown through its read-only `?watch` link; the setup form in `?preview` mode, where nothing is signed.
 - **Cards:** in Steward's style. Every number and hash on them is real, taken from `scripts/check-live.mjs`, the claim scan and this repo's docs.
-- **Scenes 6–7:** a time-lapse of the showcase vault's watch page, one frame every 3 minutes from 17:57 to 23:41 UTC on 2026-11-27. It covers the three hourly claims, `[!] WARNING` at 22:17, and `(v) RELEASED` at 23:35, followed by the release's three transactions.
-- **The file is local, not in the repo:** `steward-demo.mp4` (about 9.6 MB); the time-lapse alone is `steward-showcase/timelapse.mp4`.
+- **Time-lapses:** frames of the showcase vault's watch page, one every 3 minutes from 20:56 to 00:04 UTC on 2026-11-27/28. They cover the last hourly claim (21:12), `[!] WARNING` (22:17) and `(v) RELEASED` (23:35).
+- **Files:** local, not in the repo. `steward-demo-star.mp4` is the submission cut; `steward-demo.mp4` is the first, 2:18 cut; `steward-showcase/timelapse.mp4` is the time-lapse alone.
 
 The script below is the longer manual version. Use it to re-shoot any scene live.
 
@@ -187,15 +197,18 @@ Every user gets a savings vault on Base and their own Rulebook, a reactive contr
 3. Guardian: if you go silent on every chain, it warns, waits a full grace period, then releases your vault to the person you chose. Shown here on mainnet with real USDC.
 
 Chapters:
-00:00 Paid, and already saved
-00:08 The problem
-00:22 What Steward is
-00:32 Setup in three signatures
-00:55 Pay yourself first, live
-01:20 Claim and secure on mainnet
-01:40 The Guardian: a full cycle on mainnet
-02:15 Proof anyone can check
-02:35 Safety limits
+00:00 Paid, saved, released: no one pressed a button
+00:14 Situation: your bank runs money rules, your wallet doesn't
+00:35 Task: three rules that run themselves
+00:50 Action: how it works on Reactive Network
+01:08 Action: setup in three signatures
+01:17 Action: pay yourself first, on mainnet
+01:29 Action: claim and secure
+01:39 Action: the Guardian
+01:54 Result: a full Guardian cycle on mainnet
+02:05 Result: by the numbers
+02:19 Result: a live vault anyone can check
+02:29 Safety limits
 
 Try it: https://steward-reactive.vercel.app/
 See the builder's real mainnet vault, read-only: https://steward-reactive.vercel.app/?watch=0x810fCBF8A695Ffa0e4480207c667995139F33276&net=mainnet
@@ -204,7 +217,7 @@ Check every claim yourself, no keys: node scripts/check-live.mjs
 
 Built for the Reactive Omni Buildathon, Set It and Forget It track.
 
-What is real and what is sped up: Scene 1 and Scenes 6–8 are Base and Reactive mainnet with real USDC. Setup and the live split (Scenes 4–5) are on testnet. The Guardian demo vault uses short timers (4 hours of silence, 1 hour of grace) and is shown as a time-lapse; the builder's own vault uses 90 days and 14 days. Small, unaudited amounts only.
+What is real and what is sped up: every transaction shown is on Base, Arbitrum and Reactive mainnet with real USDC. The setup form is shown in preview mode, where nothing is signed. The Guardian demo vault uses short timers (4 hours of silence, 1 hour of grace) and is shown as a time-lapse; the builder's own vault uses 90 days and 14 days. Small, unaudited amounts only.
 
 #ReactiveNetwork #Base #Arbitrum #DeFi #Savings #Buildathon
 ```
